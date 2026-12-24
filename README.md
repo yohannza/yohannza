@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Yohanna 👋
 
-<!--
-**yohannza/yohannza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphic designer & video editor from Cairo, Egypt. I build free browser tools and create documentary content.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎨 Logo animation, branding & social media design
+- 🎬 AI documentary films & short-form video ads
+- 🛠️ Free online tools — [ToolPick](https://toolpickhq.github.io/) (100+ tools, no signup)
+- 🖼️ Premium editable design templates
+
+## Find me
+
+- 🌐 ToolPick: https://toolpickhq.github.io/
+- 📺 YouTube: وثائقيات حقيقية وروايات تاريخية (@wasaeiki)
+- 🛒 Templates & worksheets: https://hannaheart71.gumroad.com
